@@ -1,0 +1,19 @@
+{
+  "name": "Eyescappy #3296 — Operator",
+  "description": "One hypnotic spiral eye marks this Telephone Eyescappy capybara — Operator, an original from the 3,333 collection.",
+  "image": "telephone-operator.webp",
+  "attributes": [
+    {
+      "trait_type": "Type",
+      "value": "Telephone"
+    },
+    {
+      "trait_type": "Edition",
+      "value": "Original"
+    },
+    {
+      "trait_type": "Rarity",
+      "value": "Uncommon"
+    }
+  ]
+}

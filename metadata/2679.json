@@ -1,0 +1,19 @@
+{
+  "name": "Eyescappy #2679 — Bath",
+  "description": "One hypnotic spiral eye marks this Bubble Eyescappy capybara — Bath, an original from the 3,333 collection.",
+  "image": "bubble-bath.webp",
+  "attributes": [
+    {
+      "trait_type": "Type",
+      "value": "Bubble"
+    },
+    {
+      "trait_type": "Edition",
+      "value": "Original"
+    },
+    {
+      "trait_type": "Rarity",
+      "value": "Rare"
+    }
+  ]
+}

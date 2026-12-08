@@ -1,0 +1,19 @@
+{
+  "name": "Eyescappy #2518 — Capo",
+  "description": "One hypnotic spiral eye marks this Mafia Eyescappy capybara — Capo, an original from the 3,333 collection.",
+  "image": "mafia-capo.webp",
+  "attributes": [
+    {
+      "trait_type": "Type",
+      "value": "Mafia"
+    },
+    {
+      "trait_type": "Edition",
+      "value": "Original"
+    },
+    {
+      "trait_type": "Rarity",
+      "value": "Uncommon"
+    }
+  ]
+}

@@ -1,0 +1,19 @@
+{
+  "name": "Eyescappy #3299 — Traveler",
+  "description": "One hypnotic spiral eye marks this Time Eyescappy capybara — Traveler, an original from the 3,333 collection.",
+  "image": "time-traveler.webp",
+  "attributes": [
+    {
+      "trait_type": "Type",
+      "value": "Time"
+    },
+    {
+      "trait_type": "Edition",
+      "value": "Original"
+    },
+    {
+      "trait_type": "Rarity",
+      "value": "Uncommon"
+    }
+  ]
+}

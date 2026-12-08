@@ -1,0 +1,19 @@
+{
+  "name": "Eyescappy #2666 — Barista",
+  "description": "One hypnotic spiral eye marks this Barista Eyescappy capybara — Barista, an original from the 3,333 collection.",
+  "image": "barista.webp",
+  "attributes": [
+    {
+      "trait_type": "Type",
+      "value": "Barista"
+    },
+    {
+      "trait_type": "Edition",
+      "value": "Original"
+    },
+    {
+      "trait_type": "Rarity",
+      "value": "Rare"
+    }
+  ]
+}

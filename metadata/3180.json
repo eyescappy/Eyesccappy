@@ -1,0 +1,19 @@
+{
+  "name": "Eyescappy #3180 — Thorns",
+  "description": "One hypnotic spiral eye marks this MAYC2 Eyescappy capybara — Thorns, an original from the 3,333 collection.",
+  "image": "mayc2-thorns.webp",
+  "attributes": [
+    {
+      "trait_type": "Type",
+      "value": "MAYC2"
+    },
+    {
+      "trait_type": "Edition",
+      "value": "Original"
+    },
+    {
+      "trait_type": "Rarity",
+      "value": "Uncommon"
+    }
+  ]
+}

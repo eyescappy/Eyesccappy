@@ -1,0 +1,19 @@
+{
+  "name": "Eyescappy #3203 — Nurse",
+  "description": "One hypnotic spiral eye marks this Nurse Eyescappy capybara — Nurse, an original from the 3,333 collection.",
+  "image": "nurse.webp",
+  "attributes": [
+    {
+      "trait_type": "Type",
+      "value": "Nurse"
+    },
+    {
+      "trait_type": "Edition",
+      "value": "Original"
+    },
+    {
+      "trait_type": "Rarity",
+      "value": "Uncommon"
+    }
+  ]
+}

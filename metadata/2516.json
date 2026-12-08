@@ -1,0 +1,19 @@
+{
+  "name": "Eyescappy #2516 — Bratva",
+  "description": "One hypnotic spiral eye marks this Mafia Eyescappy capybara — Bratva, an original from the 3,333 collection.",
+  "image": "mafia-bratva.webp",
+  "attributes": [
+    {
+      "trait_type": "Type",
+      "value": "Mafia"
+    },
+    {
+      "trait_type": "Edition",
+      "value": "Original"
+    },
+    {
+      "trait_type": "Rarity",
+      "value": "Uncommon"
+    }
+  ]
+}

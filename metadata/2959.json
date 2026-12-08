@@ -1,0 +1,19 @@
+{
+  "name": "Eyescappy #2959 — Mutant Troll",
+  "description": "One hypnotic spiral eye marks this Cappy Eyescappy capybara — Mutant Troll, an original from the 3,333 collection.",
+  "image": "cappy-mutant-troll.webp",
+  "attributes": [
+    {
+      "trait_type": "Type",
+      "value": "Cappy"
+    },
+    {
+      "trait_type": "Edition",
+      "value": "Original"
+    },
+    {
+      "trait_type": "Rarity",
+      "value": "Uncommon"
+    }
+  ]
+}

@@ -1,0 +1,19 @@
+{
+  "name": "Eyescappy #3199 — Necromancer",
+  "description": "One hypnotic spiral eye marks this Necromancer Eyescappy capybara — Necromancer, an original from the 3,333 collection.",
+  "image": "necromancer.webp",
+  "attributes": [
+    {
+      "trait_type": "Type",
+      "value": "Necromancer"
+    },
+    {
+      "trait_type": "Edition",
+      "value": "Original"
+    },
+    {
+      "trait_type": "Rarity",
+      "value": "Uncommon"
+    }
+  ]
+}

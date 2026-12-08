@@ -1,0 +1,19 @@
+{
+  "name": "Eyescappy #3097 — Critic",
+  "description": "One hypnotic spiral eye marks this Food Eyescappy capybara — Critic, an original from the 3,333 collection.",
+  "image": "food-critic.webp",
+  "attributes": [
+    {
+      "trait_type": "Type",
+      "value": "Food"
+    },
+    {
+      "trait_type": "Edition",
+      "value": "Original"
+    },
+    {
+      "trait_type": "Rarity",
+      "value": "Uncommon"
+    }
+  ]
+}

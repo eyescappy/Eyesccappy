@@ -1,0 +1,19 @@
+{
+  "name": "Eyescappy #2446 — Hippie",
+  "description": "One hypnotic spiral eye marks this Vault Eyescappy capybara — Hippie, an original from the 3,333 collection.",
+  "image": "vault-hippie.webp",
+  "attributes": [
+    {
+      "trait_type": "Type",
+      "value": "Vault"
+    },
+    {
+      "trait_type": "Edition",
+      "value": "Original"
+    },
+    {
+      "trait_type": "Rarity",
+      "value": "Rare"
+    }
+  ]
+}

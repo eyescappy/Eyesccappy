@@ -1,0 +1,19 @@
+{
+  "name": "Eyescappy #3120 — Glider",
+  "description": "One hypnotic spiral eye marks this Hang Eyescappy capybara — Glider, an original from the 3,333 collection.",
+  "image": "hang-glider.webp",
+  "attributes": [
+    {
+      "trait_type": "Type",
+      "value": "Hang"
+    },
+    {
+      "trait_type": "Edition",
+      "value": "Original"
+    },
+    {
+      "trait_type": "Rarity",
+      "value": "Uncommon"
+    }
+  ]
+}

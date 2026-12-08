@@ -1,0 +1,19 @@
+{
+  "name": "Eyescappy #3119 — Hades",
+  "description": "One hypnotic spiral eye marks this Hades Eyescappy capybara — Hades, an original from the 3,333 collection.",
+  "image": "hades.webp",
+  "attributes": [
+    {
+      "trait_type": "Type",
+      "value": "Hades"
+    },
+    {
+      "trait_type": "Edition",
+      "value": "Original"
+    },
+    {
+      "trait_type": "Rarity",
+      "value": "Uncommon"
+    }
+  ]
+}

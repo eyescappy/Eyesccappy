@@ -1,0 +1,19 @@
+{
+  "name": "Eyescappy #3288 — Surgeon",
+  "description": "One hypnotic spiral eye marks this Surgeon Eyescappy capybara — Surgeon, an original from the 3,333 collection.",
+  "image": "surgeon.webp",
+  "attributes": [
+    {
+      "trait_type": "Type",
+      "value": "Surgeon"
+    },
+    {
+      "trait_type": "Edition",
+      "value": "Original"
+    },
+    {
+      "trait_type": "Rarity",
+      "value": "Uncommon"
+    }
+  ]
+}

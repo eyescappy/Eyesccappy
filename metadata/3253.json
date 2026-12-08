@@ -1,0 +1,19 @@
+{
+  "name": "Eyescappy #3253 — Smith",
+  "description": "One hypnotic spiral eye marks this Rune Eyescappy capybara — Smith, an original from the 3,333 collection.",
+  "image": "rune-smith.webp",
+  "attributes": [
+    {
+      "trait_type": "Type",
+      "value": "Rune"
+    },
+    {
+      "trait_type": "Edition",
+      "value": "Original"
+    },
+    {
+      "trait_type": "Rarity",
+      "value": "Uncommon"
+    }
+  ]
+}

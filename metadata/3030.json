@@ -1,0 +1,19 @@
+{
+  "name": "Eyescappy #3030 — Cartographer",
+  "description": "One hypnotic spiral eye marks this Cartographer Eyescappy capybara — Cartographer, an original from the 3,333 collection.",
+  "image": "cartographer.webp",
+  "attributes": [
+    {
+      "trait_type": "Type",
+      "value": "Cartographer"
+    },
+    {
+      "trait_type": "Edition",
+      "value": "Original"
+    },
+    {
+      "trait_type": "Rarity",
+      "value": "Rare"
+    }
+  ]
+}

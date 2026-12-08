@@ -1,0 +1,19 @@
+{
+  "name": "Eyescappy #3139 — Judge",
+  "description": "One hypnotic spiral eye marks this Judge Eyescappy capybara — Judge, an original from the 3,333 collection.",
+  "image": "judge.webp",
+  "attributes": [
+    {
+      "trait_type": "Type",
+      "value": "Judge"
+    },
+    {
+      "trait_type": "Edition",
+      "value": "Original"
+    },
+    {
+      "trait_type": "Rarity",
+      "value": "Uncommon"
+    }
+  ]
+}

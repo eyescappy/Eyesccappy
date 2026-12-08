@@ -1,0 +1,19 @@
+{
+  "name": "Eyescappy #2667 — Player",
+  "description": "One hypnotic spiral eye marks this Basketball Eyescappy capybara — Player, an original from the 3,333 collection.",
+  "image": "basketball-player.webp",
+  "attributes": [
+    {
+      "trait_type": "Type",
+      "value": "Basketball"
+    },
+    {
+      "trait_type": "Edition",
+      "value": "Original"
+    },
+    {
+      "trait_type": "Rarity",
+      "value": "Rare"
+    }
+  ]
+}

@@ -1,0 +1,19 @@
+{
+  "name": "Eyescappy #3034 — Centaur",
+  "description": "One hypnotic spiral eye marks this Centaur Eyescappy capybara — Centaur, an original from the 3,333 collection.",
+  "image": "centaur.webp",
+  "attributes": [
+    {
+      "trait_type": "Type",
+      "value": "Centaur"
+    },
+    {
+      "trait_type": "Edition",
+      "value": "Original"
+    },
+    {
+      "trait_type": "Rarity",
+      "value": "Rare"
+    }
+  ]
+}

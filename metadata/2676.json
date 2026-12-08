@@ -1,0 +1,19 @@
+{
+  "name": "Eyescappy #2676 — Boxer",
+  "description": "One hypnotic spiral eye marks this Boxer Eyescappy capybara — Boxer, an original from the 3,333 collection.",
+  "image": "boxer.webp",
+  "attributes": [
+    {
+      "trait_type": "Type",
+      "value": "Boxer"
+    },
+    {
+      "trait_type": "Edition",
+      "value": "Original"
+    },
+    {
+      "trait_type": "Rarity",
+      "value": "Rare"
+    }
+  ]
+}

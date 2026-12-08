@@ -1,0 +1,19 @@
+{
+  "name": "Eyescappy #3280 — Streamer",
+  "description": "One hypnotic spiral eye marks this Streamer Eyescappy capybara — Streamer, an original from the 3,333 collection.",
+  "image": "streamer.webp",
+  "attributes": [
+    {
+      "trait_type": "Type",
+      "value": "Streamer"
+    },
+    {
+      "trait_type": "Edition",
+      "value": "Original"
+    },
+    {
+      "trait_type": "Rarity",
+      "value": "Uncommon"
+    }
+  ]
+}

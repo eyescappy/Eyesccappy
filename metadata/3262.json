@@ -1,0 +1,19 @@
+{
+  "name": "Eyescappy #3262 — Saxophonist",
+  "description": "One hypnotic spiral eye marks this Saxophonist Eyescappy capybara — Saxophonist, an original from the 3,333 collection.",
+  "image": "saxophonist.webp",
+  "attributes": [
+    {
+      "trait_type": "Type",
+      "value": "Saxophonist"
+    },
+    {
+      "trait_type": "Edition",
+      "value": "Original"
+    },
+    {
+      "trait_type": "Rarity",
+      "value": "Uncommon"
+    }
+  ]
+}

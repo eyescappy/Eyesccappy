@@ -1,0 +1,19 @@
+{
+  "name": "Eyescappy #2631 — Maker",
+  "description": "One hypnotic spiral eye marks this Kite Eyescappy capybara — Maker, an original from the 3,333 collection.",
+  "image": "kite-maker.webp",
+  "attributes": [
+    {
+      "trait_type": "Type",
+      "value": "Kite"
+    },
+    {
+      "trait_type": "Edition",
+      "value": "Original"
+    },
+    {
+      "trait_type": "Rarity",
+      "value": "Uncommon"
+    }
+  ]
+}

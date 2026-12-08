@@ -1,0 +1,19 @@
+{
+  "name": "Eyescappy #3155 — Matador",
+  "description": "One hypnotic spiral eye marks this Matador Eyescappy capybara — Matador, an original from the 3,333 collection.",
+  "image": "matador.webp",
+  "attributes": [
+    {
+      "trait_type": "Type",
+      "value": "Matador"
+    },
+    {
+      "trait_type": "Edition",
+      "value": "Original"
+    },
+    {
+      "trait_type": "Rarity",
+      "value": "Uncommon"
+    }
+  ]
+}

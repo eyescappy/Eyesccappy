@@ -1,0 +1,19 @@
+{
+  "name": "Eyescappy #3266 — Shaman",
+  "description": "One hypnotic spiral eye marks this Shaman Eyescappy capybara — Shaman, an original from the 3,333 collection.",
+  "image": "shaman.webp",
+  "attributes": [
+    {
+      "trait_type": "Type",
+      "value": "Shaman"
+    },
+    {
+      "trait_type": "Edition",
+      "value": "Original"
+    },
+    {
+      "trait_type": "Rarity",
+      "value": "Uncommon"
+    }
+  ]
+}

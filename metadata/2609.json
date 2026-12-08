@@ -1,0 +1,19 @@
+{
+  "name": "Eyescappy #2609 — Brain",
+  "description": "One hypnotic spiral eye marks this MAYC Eyescappy capybara — Brain, an original from the 3,333 collection.",
+  "image": "mayc-brain.webp",
+  "attributes": [
+    {
+      "trait_type": "Type",
+      "value": "MAYC"
+    },
+    {
+      "trait_type": "Edition",
+      "value": "Original"
+    },
+    {
+      "trait_type": "Rarity",
+      "value": "Uncommon"
+    }
+  ]
+}

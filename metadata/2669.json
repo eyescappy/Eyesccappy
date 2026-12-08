@@ -1,0 +1,19 @@
+{
+  "name": "Eyescappy #2669 — Bee",
+  "description": "One hypnotic spiral eye marks this Bee Eyescappy capybara — Bee, an original from the 3,333 collection.",
+  "image": "bee.webp",
+  "attributes": [
+    {
+      "trait_type": "Type",
+      "value": "Bee"
+    },
+    {
+      "trait_type": "Edition",
+      "value": "Original"
+    },
+    {
+      "trait_type": "Rarity",
+      "value": "Rare"
+    }
+  ]
+}

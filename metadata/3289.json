@@ -1,0 +1,19 @@
+{
+  "name": "Eyescappy #3289 — Chef",
+  "description": "One hypnotic spiral eye marks this Sushi Eyescappy capybara — Chef, an original from the 3,333 collection.",
+  "image": "sushi-chef.webp",
+  "attributes": [
+    {
+      "trait_type": "Type",
+      "value": "Sushi"
+    },
+    {
+      "trait_type": "Edition",
+      "value": "Original"
+    },
+    {
+      "trait_type": "Rarity",
+      "value": "Uncommon"
+    }
+  ]
+}

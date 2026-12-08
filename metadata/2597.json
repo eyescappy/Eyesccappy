@@ -1,0 +1,19 @@
+{
+  "name": "Eyescappy #2597 — Cappy Pink",
+  "description": "One hypnotic spiral eye marks this Suit Eyescappy capybara — Cappy Pink, an original from the 3,333 collection.",
+  "image": "suit-cappy-pink.webp",
+  "attributes": [
+    {
+      "trait_type": "Type",
+      "value": "Suit"
+    },
+    {
+      "trait_type": "Edition",
+      "value": "Original"
+    },
+    {
+      "trait_type": "Rarity",
+      "value": "Uncommon"
+    }
+  ]
+}

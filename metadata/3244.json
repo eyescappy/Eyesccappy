@@ -1,0 +1,19 @@
+{
+  "name": "Eyescappy #3244 — Host",
+  "description": "One hypnotic spiral eye marks this Radio Eyescappy capybara — Host, an original from the 3,333 collection.",
+  "image": "radio-host.webp",
+  "attributes": [
+    {
+      "trait_type": "Type",
+      "value": "Radio"
+    },
+    {
+      "trait_type": "Edition",
+      "value": "Original"
+    },
+    {
+      "trait_type": "Rarity",
+      "value": "Uncommon"
+    }
+  ]
+}

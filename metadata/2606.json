@@ -1,0 +1,19 @@
+{
+  "name": "Eyescappy #2606 — Cappy Wink",
+  "description": "One hypnotic spiral eye marks this Suit Eyescappy capybara — Cappy Wink, an original from the 3,333 collection.",
+  "image": "suit-cappy-wink.webp",
+  "attributes": [
+    {
+      "trait_type": "Type",
+      "value": "Suit"
+    },
+    {
+      "trait_type": "Edition",
+      "value": "Original"
+    },
+    {
+      "trait_type": "Rarity",
+      "value": "Uncommon"
+    }
+  ]
+}

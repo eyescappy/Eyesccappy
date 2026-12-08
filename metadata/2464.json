@@ -1,0 +1,19 @@
+{
+  "name": "Eyescappy #2464 — Samurai",
+  "description": "One hypnotic spiral eye marks this Vault Eyescappy capybara — Samurai, an original from the 3,333 collection.",
+  "image": "vault-samurai.webp",
+  "attributes": [
+    {
+      "trait_type": "Type",
+      "value": "Vault"
+    },
+    {
+      "trait_type": "Edition",
+      "value": "Original"
+    },
+    {
+      "trait_type": "Rarity",
+      "value": "Rare"
+    }
+  ]
+}

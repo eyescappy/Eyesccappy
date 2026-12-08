@@ -1,0 +1,19 @@
+{
+  "name": "Eyescappy #2650 — Champion",
+  "description": "One hypnotic spiral eye marks this Arcade Eyescappy capybara — Champion, an original from the 3,333 collection.",
+  "image": "arcade-champion.webp",
+  "attributes": [
+    {
+      "trait_type": "Type",
+      "value": "Arcade"
+    },
+    {
+      "trait_type": "Edition",
+      "value": "Original"
+    },
+    {
+      "trait_type": "Rarity",
+      "value": "Rare"
+    }
+  ]
+}

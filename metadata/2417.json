@@ -1,0 +1,19 @@
+{
+  "name": "Eyescappy #2417 — Zonked",
+  "description": "One hypnotic spiral eye marks this Mega Eyescappy capybara — Zonked, an original from the 3,333 collection.",
+  "image": "mega-zonked.webp",
+  "attributes": [
+    {
+      "trait_type": "Type",
+      "value": "Mega"
+    },
+    {
+      "trait_type": "Edition",
+      "value": "Original"
+    },
+    {
+      "trait_type": "Rarity",
+      "value": "Rare"
+    }
+  ]
+}

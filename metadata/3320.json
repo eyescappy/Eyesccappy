@@ -1,0 +1,19 @@
+{
+  "name": "Eyescappy #3320 — Warlock",
+  "description": "One hypnotic spiral eye marks this Warlock Eyescappy capybara — Warlock, an original from the 3,333 collection.",
+  "image": "warlock.webp",
+  "attributes": [
+    {
+      "trait_type": "Type",
+      "value": "Warlock"
+    },
+    {
+      "trait_type": "Edition",
+      "value": "Original"
+    },
+    {
+      "trait_type": "Rarity",
+      "value": "Uncommon"
+    }
+  ]
+}

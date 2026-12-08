@@ -1,0 +1,19 @@
+{
+  "name": "Eyescappy #3228 — Podcaster",
+  "description": "One hypnotic spiral eye marks this Podcaster Eyescappy capybara — Podcaster, an original from the 3,333 collection.",
+  "image": "podcaster.webp",
+  "attributes": [
+    {
+      "trait_type": "Type",
+      "value": "Podcaster"
+    },
+    {
+      "trait_type": "Edition",
+      "value": "Original"
+    },
+    {
+      "trait_type": "Rarity",
+      "value": "Uncommon"
+    }
+  ]
+}

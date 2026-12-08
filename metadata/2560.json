@@ -1,0 +1,19 @@
+{
+  "name": "Eyescappy #2560 — Leopard",
+  "description": "One hypnotic spiral eye marks this Color Eyescappy capybara — Leopard, an original from the 3,333 collection.",
+  "image": "color-leopard.webp",
+  "attributes": [
+    {
+      "trait_type": "Type",
+      "value": "Color"
+    },
+    {
+      "trait_type": "Edition",
+      "value": "Original"
+    },
+    {
+      "trait_type": "Rarity",
+      "value": "Uncommon"
+    }
+  ]
+}

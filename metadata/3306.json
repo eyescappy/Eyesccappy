@@ -1,0 +1,19 @@
+{
+  "name": "Eyescappy #3306 — Chief",
+  "description": "One hypnotic spiral eye marks this Tribal Eyescappy capybara — Chief, an original from the 3,333 collection.",
+  "image": "tribal-chief.webp",
+  "attributes": [
+    {
+      "trait_type": "Type",
+      "value": "Tribal"
+    },
+    {
+      "trait_type": "Edition",
+      "value": "Original"
+    },
+    {
+      "trait_type": "Rarity",
+      "value": "Uncommon"
+    }
+  ]
+}

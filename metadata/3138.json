@@ -1,0 +1,19 @@
+{
+  "name": "Eyescappy #3138 — Jeweler",
+  "description": "One hypnotic spiral eye marks this Jeweler Eyescappy capybara — Jeweler, an original from the 3,333 collection.",
+  "image": "jeweler.webp",
+  "attributes": [
+    {
+      "trait_type": "Type",
+      "value": "Jeweler"
+    },
+    {
+      "trait_type": "Edition",
+      "value": "Original"
+    },
+    {
+      "trait_type": "Rarity",
+      "value": "Uncommon"
+    }
+  ]
+}

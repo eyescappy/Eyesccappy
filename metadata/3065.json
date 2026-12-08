@@ -1,0 +1,19 @@
+{
+  "name": "Eyescappy #3065 — Waiter",
+  "description": "One hypnotic spiral eye marks this Diner Eyescappy capybara — Waiter, an original from the 3,333 collection.",
+  "image": "diner-waiter.webp",
+  "attributes": [
+    {
+      "trait_type": "Type",
+      "value": "Diner"
+    },
+    {
+      "trait_type": "Edition",
+      "value": "Original"
+    },
+    {
+      "trait_type": "Rarity",
+      "value": "Uncommon"
+    }
+  ]
+}

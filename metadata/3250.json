@@ -1,0 +1,19 @@
+{
+  "name": "Eyescappy #3250 — Rocker",
+  "description": "One hypnotic spiral eye marks this Rocker Eyescappy capybara — Rocker, an original from the 3,333 collection.",
+  "image": "rocker.webp",
+  "attributes": [
+    {
+      "trait_type": "Type",
+      "value": "Rocker"
+    },
+    {
+      "trait_type": "Edition",
+      "value": "Original"
+    },
+    {
+      "trait_type": "Rarity",
+      "value": "Uncommon"
+    }
+  ]
+}

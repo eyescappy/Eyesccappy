@@ -1,0 +1,19 @@
+{
+  "name": "Eyescappy #2674 — Blacksmith",
+  "description": "One hypnotic spiral eye marks this Blacksmith Eyescappy capybara — Blacksmith, an original from the 3,333 collection.",
+  "image": "blacksmith.webp",
+  "attributes": [
+    {
+      "trait_type": "Type",
+      "value": "Blacksmith"
+    },
+    {
+      "trait_type": "Edition",
+      "value": "Original"
+    },
+    {
+      "trait_type": "Rarity",
+      "value": "Rare"
+    }
+  ]
+}

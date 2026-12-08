@@ -1,0 +1,19 @@
+{
+  "name": "Eyescappy #3153 — Runner",
+  "description": "One hypnotic spiral eye marks this Marathon Eyescappy capybara — Runner, an original from the 3,333 collection.",
+  "image": "marathon-runner.webp",
+  "attributes": [
+    {
+      "trait_type": "Type",
+      "value": "Marathon"
+    },
+    {
+      "trait_type": "Edition",
+      "value": "Original"
+    },
+    {
+      "trait_type": "Rarity",
+      "value": "Uncommon"
+    }
+  ]
+}

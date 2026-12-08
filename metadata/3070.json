@@ -1,0 +1,19 @@
+{
+  "name": "Eyescappy #3070 — Groomer",
+  "description": "One hypnotic spiral eye marks this Dog Eyescappy capybara — Groomer, an original from the 3,333 collection.",
+  "image": "dog-groomer.webp",
+  "attributes": [
+    {
+      "trait_type": "Type",
+      "value": "Dog"
+    },
+    {
+      "trait_type": "Edition",
+      "value": "Original"
+    },
+    {
+      "trait_type": "Rarity",
+      "value": "Uncommon"
+    }
+  ]
+}

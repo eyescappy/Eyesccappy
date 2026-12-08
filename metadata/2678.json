@@ -1,0 +1,19 @@
+{
+  "name": "Eyescappy #2678 — Brewmaster",
+  "description": "One hypnotic spiral eye marks this Brewmaster Eyescappy capybara — Brewmaster, an original from the 3,333 collection.",
+  "image": "brewmaster.webp",
+  "attributes": [
+    {
+      "trait_type": "Type",
+      "value": "Brewmaster"
+    },
+    {
+      "trait_type": "Edition",
+      "value": "Original"
+    },
+    {
+      "trait_type": "Rarity",
+      "value": "Rare"
+    }
+  ]
+}

@@ -1,0 +1,19 @@
+{
+  "name": "Eyescappy #3037 — Cheesemaker",
+  "description": "One hypnotic spiral eye marks this Cheesemaker Eyescappy capybara — Cheesemaker, an original from the 3,333 collection.",
+  "image": "cheesemaker.webp",
+  "attributes": [
+    {
+      "trait_type": "Type",
+      "value": "Cheesemaker"
+    },
+    {
+      "trait_type": "Edition",
+      "value": "Original"
+    },
+    {
+      "trait_type": "Rarity",
+      "value": "Rare"
+    }
+  ]
+}

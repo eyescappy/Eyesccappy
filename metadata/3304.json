@@ -1,0 +1,19 @@
+{
+  "name": "Eyescappy #3304 — Driver",
+  "description": "One hypnotic spiral eye marks this Train Eyescappy capybara — Driver, an original from the 3,333 collection.",
+  "image": "train-driver.webp",
+  "attributes": [
+    {
+      "trait_type": "Type",
+      "value": "Train"
+    },
+    {
+      "trait_type": "Edition",
+      "value": "Original"
+    },
+    {
+      "trait_type": "Rarity",
+      "value": "Uncommon"
+    }
+  ]
+}

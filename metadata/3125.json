@@ -1,0 +1,19 @@
+{
+  "name": "Eyescappy #3125 — Hiphop",
+  "description": "One hypnotic spiral eye marks this Hiphop Eyescappy capybara — Hiphop, an original from the 3,333 collection.",
+  "image": "hiphop.webp",
+  "attributes": [
+    {
+      "trait_type": "Type",
+      "value": "Hiphop"
+    },
+    {
+      "trait_type": "Edition",
+      "value": "Original"
+    },
+    {
+      "trait_type": "Rarity",
+      "value": "Uncommon"
+    }
+  ]
+}

@@ -1,0 +1,19 @@
+{
+  "name": "Eyescappy #3100 — Frog",
+  "description": "One hypnotic spiral eye marks this Frog Eyescappy capybara — Frog, an original from the 3,333 collection.",
+  "image": "frog.webp",
+  "attributes": [
+    {
+      "trait_type": "Type",
+      "value": "Frog"
+    },
+    {
+      "trait_type": "Edition",
+      "value": "Original"
+    },
+    {
+      "trait_type": "Rarity",
+      "value": "Uncommon"
+    }
+  ]
+}

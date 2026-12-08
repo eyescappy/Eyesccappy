@@ -1,0 +1,19 @@
+{
+  "name": "Eyescappy #3323 — Welder",
+  "description": "One hypnotic spiral eye marks this Welder Eyescappy capybara — Welder, an original from the 3,333 collection.",
+  "image": "welder.webp",
+  "attributes": [
+    {
+      "trait_type": "Type",
+      "value": "Welder"
+    },
+    {
+      "trait_type": "Edition",
+      "value": "Original"
+    },
+    {
+      "trait_type": "Rarity",
+      "value": "Uncommon"
+    }
+  ]
+}

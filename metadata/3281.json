@@ -1,0 +1,19 @@
+{
+  "name": "Eyescappy #3281 — Sweeper",
+  "description": "One hypnotic spiral eye marks this Street Eyescappy capybara — Sweeper, an original from the 3,333 collection.",
+  "image": "street-sweeper.webp",
+  "attributes": [
+    {
+      "trait_type": "Type",
+      "value": "Street"
+    },
+    {
+      "trait_type": "Edition",
+      "value": "Original"
+    },
+    {
+      "trait_type": "Rarity",
+      "value": "Uncommon"
+    }
+  ]
+}

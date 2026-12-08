@@ -1,0 +1,19 @@
+{
+  "name": "Eyescappy #2536 — Omerta",
+  "description": "One hypnotic spiral eye marks this Mafia Eyescappy capybara — Omerta, an original from the 3,333 collection.",
+  "image": "mafia-omerta.webp",
+  "attributes": [
+    {
+      "trait_type": "Type",
+      "value": "Mafia"
+    },
+    {
+      "trait_type": "Edition",
+      "value": "Original"
+    },
+    {
+      "trait_type": "Rarity",
+      "value": "Uncommon"
+    }
+  ]
+}

@@ -1,0 +1,19 @@
+{
+  "name": "Eyescappy #3277 — Spartan",
+  "description": "One hypnotic spiral eye marks this Spartan Eyescappy capybara — Spartan, an original from the 3,333 collection.",
+  "image": "spartan.webp",
+  "attributes": [
+    {
+      "trait_type": "Type",
+      "value": "Spartan"
+    },
+    {
+      "trait_type": "Edition",
+      "value": "Original"
+    },
+    {
+      "trait_type": "Rarity",
+      "value": "Uncommon"
+    }
+  ]
+}

@@ -1,0 +1,19 @@
+{
+  "name": "Eyescappy #3315 — Viking",
+  "description": "One hypnotic spiral eye marks this Viking Eyescappy capybara — Viking, an original from the 3,333 collection.",
+  "image": "viking.webp",
+  "attributes": [
+    {
+      "trait_type": "Type",
+      "value": "Viking"
+    },
+    {
+      "trait_type": "Edition",
+      "value": "Original"
+    },
+    {
+      "trait_type": "Rarity",
+      "value": "Uncommon"
+    }
+  ]
+}

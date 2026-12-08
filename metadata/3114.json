@@ -1,0 +1,19 @@
+{
+  "name": "Eyescappy #3114 — Artist",
+  "description": "One hypnotic spiral eye marks this Graffiti Eyescappy capybara — Artist, an original from the 3,333 collection.",
+  "image": "graffiti-artist.webp",
+  "attributes": [
+    {
+      "trait_type": "Type",
+      "value": "Graffiti"
+    },
+    {
+      "trait_type": "Edition",
+      "value": "Original"
+    },
+    {
+      "trait_type": "Rarity",
+      "value": "Uncommon"
+    }
+  ]
+}

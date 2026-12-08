@@ -1,0 +1,19 @@
+{
+  "name": "Eyescappy #3207 — Master",
+  "description": "One hypnotic spiral eye marks this Origami Eyescappy capybara — Master, an original from the 3,333 collection.",
+  "image": "origami-master.webp",
+  "attributes": [
+    {
+      "trait_type": "Type",
+      "value": "Origami"
+    },
+    {
+      "trait_type": "Edition",
+      "value": "Original"
+    },
+    {
+      "trait_type": "Rarity",
+      "value": "Uncommon"
+    }
+  ]
+}

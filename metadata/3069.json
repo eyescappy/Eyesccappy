@@ -1,0 +1,19 @@
+{
+  "name": "Eyescappy #3069 — Doctor",
+  "description": "One hypnotic spiral eye marks this Doctor Eyescappy capybara — Doctor, an original from the 3,333 collection.",
+  "image": "doctor.webp",
+  "attributes": [
+    {
+      "trait_type": "Type",
+      "value": "Doctor"
+    },
+    {
+      "trait_type": "Edition",
+      "value": "Original"
+    },
+    {
+      "trait_type": "Rarity",
+      "value": "Uncommon"
+    }
+  ]
+}

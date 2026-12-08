@@ -1,0 +1,19 @@
+{
+  "name": "Eyescappy #2704 — Cyber",
+  "description": "One hypnotic spiral eye marks this Cappy Eyescappy capybara — Cyber, an original from the 3,333 collection.",
+  "image": "cappy-cyber.webp",
+  "attributes": [
+    {
+      "trait_type": "Type",
+      "value": "Cappy"
+    },
+    {
+      "trait_type": "Edition",
+      "value": "Original"
+    },
+    {
+      "trait_type": "Rarity",
+      "value": "Uncommon"
+    }
+  ]
+}

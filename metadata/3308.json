@@ -1,0 +1,19 @@
+{
+  "name": "Eyescappy #3308 — Trumpeter",
+  "description": "One hypnotic spiral eye marks this Trumpeter Eyescappy capybara — Trumpeter, an original from the 3,333 collection.",
+  "image": "trumpeter.webp",
+  "attributes": [
+    {
+      "trait_type": "Type",
+      "value": "Trumpeter"
+    },
+    {
+      "trait_type": "Edition",
+      "value": "Original"
+    },
+    {
+      "trait_type": "Rarity",
+      "value": "Uncommon"
+    }
+  ]
+}

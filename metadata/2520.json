@@ -1,0 +1,19 @@
+{
+  "name": "Eyescappy #2520 — Casino Boss",
+  "description": "One hypnotic spiral eye marks this Mafia Eyescappy capybara — Casino Boss, an original from the 3,333 collection.",
+  "image": "mafia-casino-boss.webp",
+  "attributes": [
+    {
+      "trait_type": "Type",
+      "value": "Mafia"
+    },
+    {
+      "trait_type": "Edition",
+      "value": "Original"
+    },
+    {
+      "trait_type": "Rarity",
+      "value": "Uncommon"
+    }
+  ]
+}

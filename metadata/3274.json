@@ -1,0 +1,19 @@
+{
+  "name": "Eyescappy #3274 — Player",
+  "description": "One hypnotic spiral eye marks this Soccer Eyescappy capybara — Player, an original from the 3,333 collection.",
+  "image": "soccer-player.webp",
+  "attributes": [
+    {
+      "trait_type": "Type",
+      "value": "Soccer"
+    },
+    {
+      "trait_type": "Edition",
+      "value": "Original"
+    },
+    {
+      "trait_type": "Rarity",
+      "value": "Uncommon"
+    }
+  ]
+}

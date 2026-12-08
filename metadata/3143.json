@@ -1,0 +1,19 @@
+{
+  "name": "Eyescappy #3143 — Knitter",
+  "description": "One hypnotic spiral eye marks this Knitter Eyescappy capybara — Knitter, an original from the 3,333 collection.",
+  "image": "knitter.webp",
+  "attributes": [
+    {
+      "trait_type": "Type",
+      "value": "Knitter"
+    },
+    {
+      "trait_type": "Edition",
+      "value": "Original"
+    },
+    {
+      "trait_type": "Rarity",
+      "value": "Uncommon"
+    }
+  ]
+}

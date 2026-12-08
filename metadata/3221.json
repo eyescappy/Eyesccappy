@@ -1,0 +1,19 @@
+{
+  "name": "Eyescappy #3221 — Photographer",
+  "description": "One hypnotic spiral eye marks this Photographer Eyescappy capybara — Photographer, an original from the 3,333 collection.",
+  "image": "photographer.webp",
+  "attributes": [
+    {
+      "trait_type": "Type",
+      "value": "Photographer"
+    },
+    {
+      "trait_type": "Edition",
+      "value": "Original"
+    },
+    {
+      "trait_type": "Rarity",
+      "value": "Uncommon"
+    }
+  ]
+}

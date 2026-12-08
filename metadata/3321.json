@@ -1,0 +1,19 @@
+{
+  "name": "Eyescappy #3321 — Watchmaker",
+  "description": "One hypnotic spiral eye marks this Watchmaker Eyescappy capybara — Watchmaker, an original from the 3,333 collection.",
+  "image": "watchmaker.webp",
+  "attributes": [
+    {
+      "trait_type": "Type",
+      "value": "Watchmaker"
+    },
+    {
+      "trait_type": "Edition",
+      "value": "Original"
+    },
+    {
+      "trait_type": "Rarity",
+      "value": "Uncommon"
+    }
+  ]
+}

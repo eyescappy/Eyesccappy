@@ -1,0 +1,19 @@
+{
+  "name": "Eyescappy #2663 — Ballet",
+  "description": "One hypnotic spiral eye marks this Ballet Eyescappy capybara — Ballet, an original from the 3,333 collection.",
+  "image": "ballet.webp",
+  "attributes": [
+    {
+      "trait_type": "Type",
+      "value": "Ballet"
+    },
+    {
+      "trait_type": "Edition",
+      "value": "Original"
+    },
+    {
+      "trait_type": "Rarity",
+      "value": "Rare"
+    }
+  ]
+}

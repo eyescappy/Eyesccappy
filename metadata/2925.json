@@ -1,0 +1,19 @@
+{
+  "name": "Eyescappy #2925 — Mutant Scarecrow",
+  "description": "One hypnotic spiral eye marks this Cappy Eyescappy capybara — Mutant Scarecrow, an original from the 3,333 collection.",
+  "image": "cappy-mutant-scarecrow.webp",
+  "attributes": [
+    {
+      "trait_type": "Type",
+      "value": "Cappy"
+    },
+    {
+      "trait_type": "Edition",
+      "value": "Original"
+    },
+    {
+      "trait_type": "Rarity",
+      "value": "Uncommon"
+    }
+  ]
+}

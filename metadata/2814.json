@@ -1,0 +1,19 @@
+{
+  "name": "Eyescappy #2814 — Mutant Flamingo",
+  "description": "One hypnotic spiral eye marks this Cappy Eyescappy capybara — Mutant Flamingo, an original from the 3,333 collection.",
+  "image": "cappy-mutant-flamingo.webp",
+  "attributes": [
+    {
+      "trait_type": "Type",
+      "value": "Cappy"
+    },
+    {
+      "trait_type": "Edition",
+      "value": "Original"
+    },
+    {
+      "trait_type": "Rarity",
+      "value": "Uncommon"
+    }
+  ]
+}

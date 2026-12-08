@@ -1,0 +1,19 @@
+{
+  "name": "Eyescappy #3113 — Goth",
+  "description": "One hypnotic spiral eye marks this Goth Eyescappy capybara — Goth, an original from the 3,333 collection.",
+  "image": "goth.webp",
+  "attributes": [
+    {
+      "trait_type": "Type",
+      "value": "Goth"
+    },
+    {
+      "trait_type": "Edition",
+      "value": "Original"
+    },
+    {
+      "trait_type": "Rarity",
+      "value": "Uncommon"
+    }
+  ]
+}

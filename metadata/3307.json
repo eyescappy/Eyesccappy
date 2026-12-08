@@ -1,0 +1,19 @@
+{
+  "name": "Eyescappy #3307 — Troll",
+  "description": "One hypnotic spiral eye marks this Troll Eyescappy capybara — Troll, an original from the 3,333 collection.",
+  "image": "troll.webp",
+  "attributes": [
+    {
+      "trait_type": "Type",
+      "value": "Troll"
+    },
+    {
+      "trait_type": "Edition",
+      "value": "Original"
+    },
+    {
+      "trait_type": "Rarity",
+      "value": "Uncommon"
+    }
+  ]
+}

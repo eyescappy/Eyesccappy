@@ -1,0 +1,19 @@
+{
+  "name": "Eyescappy #3273 — Snowboarder",
+  "description": "One hypnotic spiral eye marks this Snowboarder Eyescappy capybara — Snowboarder, an original from the 3,333 collection.",
+  "image": "snowboarder.webp",
+  "attributes": [
+    {
+      "trait_type": "Type",
+      "value": "Snowboarder"
+    },
+    {
+      "trait_type": "Edition",
+      "value": "Original"
+    },
+    {
+      "trait_type": "Rarity",
+      "value": "Uncommon"
+    }
+  ]
+}

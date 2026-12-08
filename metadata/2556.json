@@ -1,0 +1,19 @@
+{
+  "name": "Eyescappy #2556 — Golden",
+  "description": "One hypnotic spiral eye marks this Color Eyescappy capybara — Golden, an original from the 3,333 collection.",
+  "image": "color-golden.webp",
+  "attributes": [
+    {
+      "trait_type": "Type",
+      "value": "Color"
+    },
+    {
+      "trait_type": "Edition",
+      "value": "Original"
+    },
+    {
+      "trait_type": "Rarity",
+      "value": "Uncommon"
+    }
+  ]
+}

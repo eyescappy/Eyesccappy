@@ -1,0 +1,19 @@
+{
+  "name": "Eyescappy #3103 — Gardener",
+  "description": "One hypnotic spiral eye marks this Gardener Eyescappy capybara — Gardener, an original from the 3,333 collection.",
+  "image": "gardener.webp",
+  "attributes": [
+    {
+      "trait_type": "Type",
+      "value": "Gardener"
+    },
+    {
+      "trait_type": "Edition",
+      "value": "Original"
+    },
+    {
+      "trait_type": "Rarity",
+      "value": "Uncommon"
+    }
+  ]
+}

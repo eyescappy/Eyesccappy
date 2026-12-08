@@ -1,0 +1,19 @@
+{
+  "name": "Eyescappy #2654 — Artemis",
+  "description": "One hypnotic spiral eye marks this Artemis Eyescappy capybara — Artemis, an original from the 3,333 collection.",
+  "image": "artemis.webp",
+  "attributes": [
+    {
+      "trait_type": "Type",
+      "value": "Artemis"
+    },
+    {
+      "trait_type": "Edition",
+      "value": "Original"
+    },
+    {
+      "trait_type": "Rarity",
+      "value": "Rare"
+    }
+  ]
+}

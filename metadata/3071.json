@@ -1,0 +1,19 @@
+{
+  "name": "Eyescappy #3071 — Tamer",
+  "description": "One hypnotic spiral eye marks this Dragon Eyescappy capybara — Tamer, an original from the 3,333 collection.",
+  "image": "dragon-tamer.webp",
+  "attributes": [
+    {
+      "trait_type": "Type",
+      "value": "Dragon"
+    },
+    {
+      "trait_type": "Edition",
+      "value": "Original"
+    },
+    {
+      "trait_type": "Rarity",
+      "value": "Uncommon"
+    }
+  ]
+}

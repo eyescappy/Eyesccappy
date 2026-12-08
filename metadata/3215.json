@@ -1,0 +1,19 @@
+{
+  "name": "Eyescappy #3215 — Perfumer",
+  "description": "One hypnotic spiral eye marks this Perfumer Eyescappy capybara — Perfumer, an original from the 3,333 collection.",
+  "image": "perfumer.webp",
+  "attributes": [
+    {
+      "trait_type": "Type",
+      "value": "Perfumer"
+    },
+    {
+      "trait_type": "Edition",
+      "value": "Original"
+    },
+    {
+      "trait_type": "Rarity",
+      "value": "Uncommon"
+    }
+  ]
+}

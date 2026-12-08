@@ -1,0 +1,19 @@
+{
+  "name": "Eyescappy #2553 — Electric",
+  "description": "One hypnotic spiral eye marks this Color Eyescappy capybara — Electric, an original from the 3,333 collection.",
+  "image": "color-electric.webp",
+  "attributes": [
+    {
+      "trait_type": "Type",
+      "value": "Color"
+    },
+    {
+      "trait_type": "Edition",
+      "value": "Original"
+    },
+    {
+      "trait_type": "Rarity",
+      "value": "Uncommon"
+    }
+  ]
+}

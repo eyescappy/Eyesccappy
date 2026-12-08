@@ -1,0 +1,19 @@
+{
+  "name": "Eyescappy #2616 — Jaw",
+  "description": "One hypnotic spiral eye marks this MAYC Eyescappy capybara — Jaw, an original from the 3,333 collection.",
+  "image": "mayc-jaw.webp",
+  "attributes": [
+    {
+      "trait_type": "Type",
+      "value": "MAYC"
+    },
+    {
+      "trait_type": "Edition",
+      "value": "Original"
+    },
+    {
+      "trait_type": "Rarity",
+      "value": "Uncommon"
+    }
+  ]
+}

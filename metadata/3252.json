@@ -1,0 +1,19 @@
+{
+  "name": "Eyescappy #3252 — Emperor",
+  "description": "One hypnotic spiral eye marks this Roman Eyescappy capybara — Emperor, an original from the 3,333 collection.",
+  "image": "roman-emperor.webp",
+  "attributes": [
+    {
+      "trait_type": "Type",
+      "value": "Roman"
+    },
+    {
+      "trait_type": "Edition",
+      "value": "Original"
+    },
+    {
+      "trait_type": "Rarity",
+      "value": "Uncommon"
+    }
+  ]
+}

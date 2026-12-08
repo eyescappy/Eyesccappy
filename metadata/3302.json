@@ -1,0 +1,19 @@
+{
+  "name": "Eyescappy #3302 — Tourist",
+  "description": "One hypnotic spiral eye marks this Tourist Eyescappy capybara — Tourist, an original from the 3,333 collection.",
+  "image": "tourist.webp",
+  "attributes": [
+    {
+      "trait_type": "Type",
+      "value": "Tourist"
+    },
+    {
+      "trait_type": "Edition",
+      "value": "Original"
+    },
+    {
+      "trait_type": "Rarity",
+      "value": "Uncommon"
+    }
+  ]
+}

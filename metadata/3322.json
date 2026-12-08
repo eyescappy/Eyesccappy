@@ -1,0 +1,19 @@
+{
+  "name": "Eyescappy #3322 — Weaver",
+  "description": "One hypnotic spiral eye marks this Weaver Eyescappy capybara — Weaver, an original from the 3,333 collection.",
+  "image": "weaver.webp",
+  "attributes": [
+    {
+      "trait_type": "Type",
+      "value": "Weaver"
+    },
+    {
+      "trait_type": "Edition",
+      "value": "Original"
+    },
+    {
+      "trait_type": "Rarity",
+      "value": "Uncommon"
+    }
+  ]
+}

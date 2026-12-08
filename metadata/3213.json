@@ -1,0 +1,19 @@
+{
+  "name": "Eyescappy #3213 — Diver",
+  "description": "One hypnotic spiral eye marks this Pearl Eyescappy capybara — Diver, an original from the 3,333 collection.",
+  "image": "pearl-diver.webp",
+  "attributes": [
+    {
+      "trait_type": "Type",
+      "value": "Pearl"
+    },
+    {
+      "trait_type": "Edition",
+      "value": "Original"
+    },
+    {
+      "trait_type": "Rarity",
+      "value": "Uncommon"
+    }
+  ]
+}

@@ -1,0 +1,19 @@
+{
+  "name": "Eyescappy #3099 — Fox",
+  "description": "One hypnotic spiral eye marks this Fox Eyescappy capybara — Fox, an original from the 3,333 collection.",
+  "image": "fox.webp",
+  "attributes": [
+    {
+      "trait_type": "Type",
+      "value": "Fox"
+    },
+    {
+      "trait_type": "Edition",
+      "value": "Original"
+    },
+    {
+      "trait_type": "Rarity",
+      "value": "Uncommon"
+    }
+  ]
+}

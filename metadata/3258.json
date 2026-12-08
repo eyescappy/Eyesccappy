@@ -1,0 +1,19 @@
+{
+  "name": "Eyescappy #3258 — Sandman",
+  "description": "One hypnotic spiral eye marks this Sandman Eyescappy capybara — Sandman, an original from the 3,333 collection.",
+  "image": "sandman.webp",
+  "attributes": [
+    {
+      "trait_type": "Type",
+      "value": "Sandman"
+    },
+    {
+      "trait_type": "Edition",
+      "value": "Original"
+    },
+    {
+      "trait_type": "Rarity",
+      "value": "Uncommon"
+    }
+  ]
+}

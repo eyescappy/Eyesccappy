@@ -1,0 +1,19 @@
+{
+  "name": "Eyescappy #3314 — Veterinarian",
+  "description": "One hypnotic spiral eye marks this Veterinarian Eyescappy capybara — Veterinarian, an original from the 3,333 collection.",
+  "image": "veterinarian.webp",
+  "attributes": [
+    {
+      "trait_type": "Type",
+      "value": "Veterinarian"
+    },
+    {
+      "trait_type": "Edition",
+      "value": "Original"
+    },
+    {
+      "trait_type": "Rarity",
+      "value": "Uncommon"
+    }
+  ]
+}

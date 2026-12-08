@@ -1,0 +1,19 @@
+{
+  "name": "Eyescappy #3087 — Farrier",
+  "description": "One hypnotic spiral eye marks this Farrier Eyescappy capybara — Farrier, an original from the 3,333 collection.",
+  "image": "farrier.webp",
+  "attributes": [
+    {
+      "trait_type": "Type",
+      "value": "Farrier"
+    },
+    {
+      "trait_type": "Edition",
+      "value": "Original"
+    },
+    {
+      "trait_type": "Rarity",
+      "value": "Uncommon"
+    }
+  ]
+}

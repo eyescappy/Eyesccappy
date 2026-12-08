@@ -1,0 +1,19 @@
+{
+  "name": "Eyescappy #3079 — Elf",
+  "description": "One hypnotic spiral eye marks this Elf Eyescappy capybara — Elf, an original from the 3,333 collection.",
+  "image": "elf.webp",
+  "attributes": [
+    {
+      "trait_type": "Type",
+      "value": "Elf"
+    },
+    {
+      "trait_type": "Edition",
+      "value": "Original"
+    },
+    {
+      "trait_type": "Rarity",
+      "value": "Uncommon"
+    }
+  ]
+}

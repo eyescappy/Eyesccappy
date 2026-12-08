@@ -1,0 +1,19 @@
+{
+  "name": "Eyescappy #3196 — Hermit",
+  "description": "One hypnotic spiral eye marks this Mountain Eyescappy capybara — Hermit, an original from the 3,333 collection.",
+  "image": "mountain-hermit.webp",
+  "attributes": [
+    {
+      "trait_type": "Type",
+      "value": "Mountain"
+    },
+    {
+      "trait_type": "Edition",
+      "value": "Original"
+    },
+    {
+      "trait_type": "Rarity",
+      "value": "Uncommon"
+    }
+  ]
+}

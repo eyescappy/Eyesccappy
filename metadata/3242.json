@@ -1,0 +1,19 @@
+{
+  "name": "Eyescappy #3242 — Queen",
+  "description": "One hypnotic spiral eye marks this Queen Eyescappy capybara — Queen, an original from the 3,333 collection.",
+  "image": "queen.webp",
+  "attributes": [
+    {
+      "trait_type": "Type",
+      "value": "Queen"
+    },
+    {
+      "trait_type": "Edition",
+      "value": "Original"
+    },
+    {
+      "trait_type": "Rarity",
+      "value": "Uncommon"
+    }
+  ]
+}

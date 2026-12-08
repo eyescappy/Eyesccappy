@@ -1,0 +1,19 @@
+{
+  "name": "Eyescappy #2999 — Sailor",
+  "description": "One hypnotic spiral eye marks this Cappy Eyescappy capybara — Sailor, an original from the 3,333 collection.",
+  "image": "cappy-sailor.webp",
+  "attributes": [
+    {
+      "trait_type": "Type",
+      "value": "Cappy"
+    },
+    {
+      "trait_type": "Edition",
+      "value": "Original"
+    },
+    {
+      "trait_type": "Rarity",
+      "value": "Uncommon"
+    }
+  ]
+}

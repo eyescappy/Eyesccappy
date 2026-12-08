@@ -1,0 +1,19 @@
+{
+  "name": "Eyescappy #2827 — Mutant Golem",
+  "description": "One hypnotic spiral eye marks this Cappy Eyescappy capybara — Mutant Golem, an original from the 3,333 collection.",
+  "image": "cappy-mutant-golem.webp",
+  "attributes": [
+    {
+      "trait_type": "Type",
+      "value": "Cappy"
+    },
+    {
+      "trait_type": "Edition",
+      "value": "Original"
+    },
+    {
+      "trait_type": "Rarity",
+      "value": "Uncommon"
+    }
+  ]
+}

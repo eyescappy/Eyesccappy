@@ -1,0 +1,19 @@
+{
+  "name": "Eyescappy #3032 — Caveman",
+  "description": "One hypnotic spiral eye marks this Caveman Eyescappy capybara — Caveman, an original from the 3,333 collection.",
+  "image": "caveman.webp",
+  "attributes": [
+    {
+      "trait_type": "Type",
+      "value": "Caveman"
+    },
+    {
+      "trait_type": "Edition",
+      "value": "Original"
+    },
+    {
+      "trait_type": "Rarity",
+      "value": "Rare"
+    }
+  ]
+}

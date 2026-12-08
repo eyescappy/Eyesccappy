@@ -1,0 +1,19 @@
+{
+  "name": "Eyescappy #3267 — Shark",
+  "description": "One hypnotic spiral eye marks this Shark Eyescappy capybara — Shark, an original from the 3,333 collection.",
+  "image": "shark.webp",
+  "attributes": [
+    {
+      "trait_type": "Type",
+      "value": "Shark"
+    },
+    {
+      "trait_type": "Edition",
+      "value": "Original"
+    },
+    {
+      "trait_type": "Rarity",
+      "value": "Uncommon"
+    }
+  ]
+}

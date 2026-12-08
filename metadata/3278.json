@@ -1,0 +1,19 @@
+{
+  "name": "Eyescappy #3278 — Collector",
+  "description": "One hypnotic spiral eye marks this Stamp Eyescappy capybara — Collector, an original from the 3,333 collection.",
+  "image": "stamp-collector.webp",
+  "attributes": [
+    {
+      "trait_type": "Type",
+      "value": "Stamp"
+    },
+    {
+      "trait_type": "Edition",
+      "value": "Original"
+    },
+    {
+      "trait_type": "Rarity",
+      "value": "Uncommon"
+    }
+  ]
+}

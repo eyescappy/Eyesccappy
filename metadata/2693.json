@@ -1,0 +1,19 @@
+{
+  "name": "Eyescappy #2693 — Biker",
+  "description": "One hypnotic spiral eye marks this Cappy Eyescappy capybara — Biker, an original from the 3,333 collection.",
+  "image": "cappy-biker.webp",
+  "attributes": [
+    {
+      "trait_type": "Type",
+      "value": "Cappy"
+    },
+    {
+      "trait_type": "Edition",
+      "value": "Original"
+    },
+    {
+      "trait_type": "Rarity",
+      "value": "Uncommon"
+    }
+  ]
+}
