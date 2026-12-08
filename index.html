@@ -514,6 +514,32 @@
   @media (max-width:1000px){.mega-row{grid-template-columns:repeat(2,1fr)}}
   @media (max-width:760px){.mega-row{grid-template-columns:repeat(2,1fr)}.mut-grid{grid-template-columns:repeat(auto-fill,minmax(140px,1fr))}}
 
+
+  /* ---------- Cool upgrades ---------- */
+  .ticker{overflow:hidden;border-top:2.5px solid var(--navy);border-bottom:2.5px solid var(--navy);background:var(--lime);transform:rotate(-1.2deg) scale(1.02);box-shadow:0 14px 34px rgba(5,2,12,.4)}
+  .ticker-track{display:flex;gap:0;width:max-content;animation:tick 26s linear infinite;padding:10px 0}
+  .ticker span{font-family:var(--chunk);font-size:15px;letter-spacing:.06em;text-transform:uppercase;color:#221a08;white-space:nowrap;padding:0 18px}
+  .ticker span i{font-style:normal;color:var(--hot)}
+  @keyframes tick{from{transform:translateX(0)}to{transform:translateX(-50%)}}
+  .stats{display:grid;grid-template-columns:repeat(4,1fr);gap:clamp(14px,1.8vw,26px);margin-top:clamp(30px,4vw,48px)}
+  .stat{background:rgba(16,10,26,.55);border:1.5px solid var(--line-soft);border-radius:var(--radius);padding:20px 18px;text-align:center;transition:transform .25s ease,border-color .25s ease,box-shadow .25s ease}
+  .stat:hover{transform:translateY(-4px) rotate(-.6deg);border-color:var(--lime);box-shadow:0 16px 34px rgba(5,2,12,.45),0 0 0 3px rgba(217,224,33,.15)}
+  .stat b{display:block;font-family:var(--display);font-weight:400;font-size:clamp(30px,3.6vw,48px);color:var(--yellow);-webkit-text-stroke:1.5px var(--navy);paint-order:stroke fill;text-shadow:3px 3px 0 var(--hot)}
+  .stat:nth-child(2) b{color:var(--cyan);text-shadow:3px 3px 0 var(--plum)}
+  .stat:nth-child(3) b{color:var(--pink);text-shadow:3px 3px 0 var(--royal)}
+  .stat:nth-child(4) b{color:var(--lime);text-shadow:3px 3px 0 var(--hot)}
+  .stat span{font-family:var(--chunk);font-size:12.5px;letter-spacing:.09em;text-transform:uppercase;color:var(--ink-dim)}
+  body.js .reveal{opacity:0;transform:translateY(26px);transition:opacity .7s ease,transform .7s cubic-bezier(.2,.6,.2,1)}
+  body.js .reveal.in{opacity:1;transform:none}
+  figure.slide .frame,figure.mut-card .frame{transition:box-shadow .3s ease,transform .3s ease}
+  figure.slide:hover .frame,figure.mut-card:hover .frame{box-shadow:0 20px 44px rgba(5,2,12,.55),0 0 0 3px rgba(255,93,162,.35);transform:translateY(-4px)}
+  .hero-art{transition:transform .5s cubic-bezier(.2,.6,.2,1)}
+  .hero-art:hover{transform:rotate(.6deg) scale(1.012)}
+  #film h2.display{text-shadow:4px 4px 0 var(--royal),8px 8px 0 rgba(255,93,162,.5)}
+  .film-frame{max-width:980px;margin:clamp(30px,4vw,50px) auto 0;border:1px solid var(--line);padding:clamp(10px,1.2vw,16px);border-radius:8px;background:rgba(16,10,26,.5);box-shadow:0 34px 70px rgba(5,2,12,.5);transform:rotate(-.5deg)}
+  .film-frame video{width:100%;height:auto;display:block;border-radius:4px;background:#000}
+  @media (max-width:760px){.stats{grid-template-columns:1fr 1fr}}
+
   /* ---------- Responsive ---------- */
   @media (max-width:1000px){
     .traits{grid-template-columns:1fr 1fr}
@@ -550,6 +576,7 @@
     <a href="#collection">Collection</a>
     <a href="#mutants">Mutants</a>
     <a class="nav-about" href="#about">About</a>
+    <a class="nav-faqs" href="#film">Film</a>
     <a class="nav-faqs" href="#faqs">FAQs</a>
   </nav>
   <a class="eyemark" href="#top" aria-label="Eyescappy — back to top">
@@ -578,11 +605,19 @@
     </div>
   </div>
 
+  <div class="ticker" aria-hidden="true"><div class="ticker-track"><span>EYESCAPPY <i>✦</i> 3,333 SOAKERS <i>✦</i> ONE SPIRAL EYE <i>✦</i> THE QUIET GUESTS <i>✦</i> 510 MUTANTS <i>✦</i> MINT ON ROBINHOOD CHAIN <i>✦</i> DATE TBA <i>✦</i> </span><span>EYESCAPPY <i>✦</i> 3,333 SOAKERS <i>✦</i> ONE SPIRAL EYE <i>✦</i> THE QUIET GUESTS <i>✦</i> 510 MUTANTS <i>✦</i> MINT ON ROBINHOOD CHAIN <i>✦</i> DATE TBA <i>✦</i> </span></div></div>
+
   <!-- Collection -->
   <section class="block" id="collection" style="padding-top:clamp(30px,4vw,54px)">
     <div class="wrap">
       <h2 class="display">The <span class="hl-y wavy">Collection</span></h2>
       <p class="subline">Six concept portraits from the Eyescappy production pack — the faces of the night.</p>
+      <div class="stats">
+        <div class="stat"><b data-count="3333">0</b><span>Soakers</span></div>
+        <div class="stat"><b data-count="510">0</b><span>Mutants</span></div>
+        <div class="stat"><b data-count="82">0</b><span>Mega Mutants</span></div>
+        <div class="stat"><b data-count="4">0</b><span>Mint Phases</span></div>
+      </div>
     </div>
     <div class="carousel">
       <div class="track" id="track" tabindex="0" aria-label="Portrait carousel">
@@ -723,6 +758,18 @@
           <span class="t-desc">Albino and mint coats, crowns and gold. The six named soakers above are the faces of the night.</span>
         </li>
       </ul>
+    </div>
+  </section>
+
+  <!-- Film -->
+  <section class="block" id="film" style="padding-top:0">
+    <div class="wrap" style="text-align:center">
+      <p class="kicker">Watch</p>
+      <h2 class="display">The <span class="hl-p">Eye</span> <span class="hl-c wavy">Opens</span></h2>
+      <p class="subline" style="margin-left:auto;margin-right:auto">The teaser from the vault — the moment the spiral eye opens and the soakers sit down.</p>
+      <div class="film-frame">
+        <video id="eyeFilm" src="assets/the-eye-opens.mp4" poster="assets/hero.webp" autoplay muted loop playsinline controls preload="metadata" aria-label="Eyescappy teaser — the eye opens"></video>
+      </div>
     </div>
   </section>
 
@@ -925,6 +972,47 @@
       search.value = ''; reset(a);
     });
     render();
+  })();
+
+  (function () {
+    document.body.classList.add('js');
+    var revealEls = document.querySelectorAll('section.block, .hero-art, .stat, figure.slide, .film-frame');
+    revealEls.forEach(function (el) { el.classList.add('reveal'); });
+    if ('IntersectionObserver' in window) {
+      var ro = new IntersectionObserver(function (entries) {
+        entries.forEach(function (e) { if (e.isIntersecting) { e.target.classList.add('in'); ro.unobserve(e.target); } });
+      }, { threshold: 0.1 });
+      revealEls.forEach(function (el) { ro.observe(el); });
+      var counters = document.querySelectorAll('[data-count]');
+      var co = new IntersectionObserver(function (entries) {
+        entries.forEach(function (e) {
+          if (!e.isIntersecting) return;
+          co.unobserve(e.target);
+          var target = parseInt(e.target.getAttribute('data-count'), 10), start = null;
+          function tick(ts) {
+            if (!start) start = ts;
+            var k = Math.min((ts - start) / 1300, 1);
+            e.target.textContent = Math.round(target * (1 - Math.pow(1 - k, 3))).toLocaleString('en-US');
+            if (k < 1) requestAnimationFrame(tick);
+          }
+          requestAnimationFrame(tick);
+        });
+      }, { threshold: 0.5 });
+      counters.forEach(function (el) { co.observe(el); });
+      var film = document.getElementById('eyeFilm');
+      if (film) {
+        var fo = new IntersectionObserver(function (entries) {
+          entries.forEach(function (e) {
+            if (e.isIntersecting) { var pr = film.play(); if (pr) pr.catch(function () {}); }
+            else { film.pause(); }
+          });
+        }, { threshold: 0.25 });
+        fo.observe(film);
+      }
+    } else {
+      revealEls.forEach(function (el) { el.classList.add('in'); });
+      document.querySelectorAll('[data-count]').forEach(function (el) { el.textContent = parseInt(el.getAttribute('data-count'), 10).toLocaleString('en-US'); });
+    }
   })();
 </script>
 
