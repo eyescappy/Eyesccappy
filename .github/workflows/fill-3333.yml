@@ -1,0 +1,46 @@
+name: Fill supply to 3333
+on:
+  push:
+    paths:
+      - 'fill-trigger.txt'
+  workflow_dispatch:
+permissions:
+  contents: write
+jobs:
+  fill:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - name: Duplicate mutants until nft/ reaches 3333 files
+        run: |
+          set -euo pipefail
+          mkdir -p metadata
+          target=3333
+          count=$(find nft -maxdepth 1 -type f | wc -l)
+          mapfile -t srcs < <(ls nft/mutant-*.webp | sort)
+          total=${#srcs[@]}
+          echo "start count=$count sources=$total"
+          i=0
+          newnum=511
+          while [ "$count" -lt "$target" ]; do
+            src="${srcs[$((i % total))]}"
+            base=$(basename "$src")
+            srcnum=$(echo "$base" | grep -oE '^mutant-0*[0-9]+' | grep -oE '[0-9]+$' | sed 's/^0\+//' )
+            [ -z "$srcnum" ] && srcnum="x"
+            dest="nft/mutant-${newnum}-dup-${srcnum}.webp"
+            if [ ! -e "$dest" ]; then
+              cp "$src" "$dest"
+              count=$((count+1))
+              printf '{\n  "name": "Eyescappy Mutant #%s (Echo of #%s)",\n  "description": "Echo edition of Mutant #%s. Same hypnotic spiral, its own identity.",\n  "image": "%s",\n  "attributes": [\n    {"trait_type": "Type", "value": "Mutant"},\n    {"trait_type": "Edition", "value": "Echo"},\n    {"trait_type": "Origin", "value": "Mutant #%s"}\n  ]\n}\n' "$newnum" "$srcnum" "$srcnum" "mutant-${newnum}-dup-${srcnum}.webp" "$srcnum" > "metadata/${newnum}.json"
+            fi
+            i=$((i+1))
+            newnum=$((newnum+1))
+          done
+          echo "final count=$count"
+      - name: Commit duplicates
+        run: |
+          git config user.name "github-actions"
+          git config user.email "actions@github.com"
+          git add nft/ metadata/
+          git diff --cached --quiet || git commit -m "Fill supply: duplicate mutants to reach 3,333 NFTs"
+          git push
