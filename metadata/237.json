@@ -1,0 +1,19 @@
+{
+  "name": "Eyescappy #237 — Pieface",
+  "description": "One hypnotic spiral eye marks this Mutant Eyescappy capybara — Pieface, an original from the 3,333 collection.",
+  "image": "mutant-237-pieface.webp",
+  "attributes": [
+    {
+      "trait_type": "Type",
+      "value": "Mutant"
+    },
+    {
+      "trait_type": "Edition",
+      "value": "Original"
+    },
+    {
+      "trait_type": "Rarity",
+      "value": "Uncommon"
+    }
+  ]
+}

@@ -1,0 +1,19 @@
+{
+  "name": "Eyescappy #302 — Ragcollector",
+  "description": "One hypnotic spiral eye marks this Mutant Eyescappy capybara — Ragcollector, an original from the 3,333 collection.",
+  "image": "mutant-302-ragcollector.webp",
+  "attributes": [
+    {
+      "trait_type": "Type",
+      "value": "Mutant"
+    },
+    {
+      "trait_type": "Edition",
+      "value": "Original"
+    },
+    {
+      "trait_type": "Rarity",
+      "value": "Uncommon"
+    }
+  ]
+}

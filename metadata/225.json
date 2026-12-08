@@ -1,0 +1,19 @@
+{
+  "name": "Eyescappy #225 — Taxidermist",
+  "description": "One hypnotic spiral eye marks this Mutant Eyescappy capybara — Taxidermist, an original from the 3,333 collection.",
+  "image": "mutant-225-taxidermist.webp",
+  "attributes": [
+    {
+      "trait_type": "Type",
+      "value": "Mutant"
+    },
+    {
+      "trait_type": "Edition",
+      "value": "Original"
+    },
+    {
+      "trait_type": "Rarity",
+      "value": "Uncommon"
+    }
+  ]
+}

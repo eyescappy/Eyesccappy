@@ -1,0 +1,19 @@
+{
+  "name": "Eyescappy #258 — Upsidedown",
+  "description": "One hypnotic spiral eye marks this Mutant Eyescappy capybara — Upsidedown, an original from the 3,333 collection.",
+  "image": "mutant-258-upsidedown.webp",
+  "attributes": [
+    {
+      "trait_type": "Type",
+      "value": "Mutant"
+    },
+    {
+      "trait_type": "Edition",
+      "value": "Original"
+    },
+    {
+      "trait_type": "Rarity",
+      "value": "Uncommon"
+    }
+  ]
+}

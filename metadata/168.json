@@ -1,0 +1,19 @@
+{
+  "name": "Eyescappy #168 — Ogre",
+  "description": "One hypnotic spiral eye marks this Mutant Eyescappy capybara — Ogre, an original from the 3,333 collection.",
+  "image": "mutant-168-ogre.webp",
+  "attributes": [
+    {
+      "trait_type": "Type",
+      "value": "Mutant"
+    },
+    {
+      "trait_type": "Edition",
+      "value": "Original"
+    },
+    {
+      "trait_type": "Rarity",
+      "value": "Uncommon"
+    }
+  ]
+}

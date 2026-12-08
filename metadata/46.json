@@ -1,0 +1,19 @@
+{
+  "name": "Eyescappy #46 — Scared",
+  "description": "One hypnotic spiral eye marks this Mutant Eyescappy capybara — Scared, an original from the 3,333 collection.",
+  "image": "mutant-46-scared.webp",
+  "attributes": [
+    {
+      "trait_type": "Type",
+      "value": "Mutant"
+    },
+    {
+      "trait_type": "Edition",
+      "value": "Original"
+    },
+    {
+      "trait_type": "Rarity",
+      "value": "Epic"
+    }
+  ]
+}

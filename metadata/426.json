@@ -1,0 +1,19 @@
+{
+  "name": "Eyescappy #426 — Pancake",
+  "description": "One hypnotic spiral eye marks this Mutant Eyescappy capybara — Pancake, an original from the 3,333 collection.",
+  "image": "mutant-426-pancake.webp",
+  "attributes": [
+    {
+      "trait_type": "Type",
+      "value": "Mutant"
+    },
+    {
+      "trait_type": "Edition",
+      "value": "Original"
+    },
+    {
+      "trait_type": "Rarity",
+      "value": "Uncommon"
+    }
+  ]
+}

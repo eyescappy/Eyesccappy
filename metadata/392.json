@@ -1,0 +1,19 @@
+{
+  "name": "Eyescappy #392 — Quetzal",
+  "description": "One hypnotic spiral eye marks this Mutant Eyescappy capybara — Quetzal, an original from the 3,333 collection.",
+  "image": "mutant-392-quetzal.webp",
+  "attributes": [
+    {
+      "trait_type": "Type",
+      "value": "Mutant"
+    },
+    {
+      "trait_type": "Edition",
+      "value": "Original"
+    },
+    {
+      "trait_type": "Rarity",
+      "value": "Uncommon"
+    }
+  ]
+}

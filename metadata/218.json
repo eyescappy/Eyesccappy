@@ -1,0 +1,19 @@
+{
+  "name": "Eyescappy #218 — Magician",
+  "description": "One hypnotic spiral eye marks this Mutant Eyescappy capybara — Magician, an original from the 3,333 collection.",
+  "image": "mutant-218-magician.webp",
+  "attributes": [
+    {
+      "trait_type": "Type",
+      "value": "Mutant"
+    },
+    {
+      "trait_type": "Edition",
+      "value": "Original"
+    },
+    {
+      "trait_type": "Rarity",
+      "value": "Uncommon"
+    }
+  ]
+}

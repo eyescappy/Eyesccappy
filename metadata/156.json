@@ -1,0 +1,19 @@
+{
+  "name": "Eyescappy #156 — Phoenix",
+  "description": "One hypnotic spiral eye marks this Mutant Eyescappy capybara — Phoenix, an original from the 3,333 collection.",
+  "image": "mutant-156-phoenix.webp",
+  "attributes": [
+    {
+      "trait_type": "Type",
+      "value": "Mutant"
+    },
+    {
+      "trait_type": "Edition",
+      "value": "Original"
+    },
+    {
+      "trait_type": "Rarity",
+      "value": "Uncommon"
+    }
+  ]
+}

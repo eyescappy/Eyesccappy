@@ -1,0 +1,19 @@
+{
+  "name": "Eyescappy #468 — Conductor",
+  "description": "One hypnotic spiral eye marks this Mutant Eyescappy capybara — Conductor, an original from the 3,333 collection.",
+  "image": "mutant-468-conductor.webp",
+  "attributes": [
+    {
+      "trait_type": "Type",
+      "value": "Mutant"
+    },
+    {
+      "trait_type": "Edition",
+      "value": "Original"
+    },
+    {
+      "trait_type": "Rarity",
+      "value": "Uncommon"
+    }
+  ]
+}

@@ -1,0 +1,19 @@
+{
+  "name": "Eyescappy #369 — Darkknight",
+  "description": "One hypnotic spiral eye marks this Mutant Eyescappy capybara — Darkknight, an original from the 3,333 collection.",
+  "image": "mutant-369-darkknight.webp",
+  "attributes": [
+    {
+      "trait_type": "Type",
+      "value": "Mutant"
+    },
+    {
+      "trait_type": "Edition",
+      "value": "Original"
+    },
+    {
+      "trait_type": "Rarity",
+      "value": "Uncommon"
+    }
+  ]
+}

@@ -1,0 +1,19 @@
+{
+  "name": "Eyescappy #44 — Office",
+  "description": "One hypnotic spiral eye marks this Mutant Eyescappy capybara — Office, an original from the 3,333 collection.",
+  "image": "mutant-44-office.webp",
+  "attributes": [
+    {
+      "trait_type": "Type",
+      "value": "Mutant"
+    },
+    {
+      "trait_type": "Edition",
+      "value": "Original"
+    },
+    {
+      "trait_type": "Rarity",
+      "value": "Epic"
+    }
+  ]
+}

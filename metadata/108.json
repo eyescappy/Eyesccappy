@@ -1,0 +1,19 @@
+{
+  "name": "Eyescappy #108 — Jellyfish",
+  "description": "One hypnotic spiral eye marks this Mutant Eyescappy capybara — Jellyfish, an original from the 3,333 collection.",
+  "image": "mutant-108-jellyfish.webp",
+  "attributes": [
+    {
+      "trait_type": "Type",
+      "value": "Mutant"
+    },
+    {
+      "trait_type": "Edition",
+      "value": "Original"
+    },
+    {
+      "trait_type": "Rarity",
+      "value": "Epic"
+    }
+  ]
+}

@@ -5,6 +5,7 @@
   "attributes": [
     {"trait_type": "Type", "value": "Mutant"},
     {"trait_type": "Edition", "value": "Echo"},
-    {"trait_type": "Origin", "value": "Mutant #489"}
+    {"trait_type": "Origin", "value": "Mutant #489"},
+    {"trait_type": "Rarity", "value": "Common"}
   ]
 }

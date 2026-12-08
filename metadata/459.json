@@ -1,0 +1,19 @@
+{
+  "name": "Eyescappy #459 — Photographer",
+  "description": "One hypnotic spiral eye marks this Mutant Eyescappy capybara — Photographer, an original from the 3,333 collection.",
+  "image": "mutant-459-photographer.webp",
+  "attributes": [
+    {
+      "trait_type": "Type",
+      "value": "Mutant"
+    },
+    {
+      "trait_type": "Edition",
+      "value": "Original"
+    },
+    {
+      "trait_type": "Rarity",
+      "value": "Uncommon"
+    }
+  ]
+}

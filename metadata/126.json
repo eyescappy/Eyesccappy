@@ -1,0 +1,19 @@
+{
+  "name": "Eyescappy #126 — Supernova",
+  "description": "One hypnotic spiral eye marks this Mutant Eyescappy capybara — Supernova, an original from the 3,333 collection.",
+  "image": "mutant-126-supernova.webp",
+  "attributes": [
+    {
+      "trait_type": "Type",
+      "value": "Mutant"
+    },
+    {
+      "trait_type": "Edition",
+      "value": "Original"
+    },
+    {
+      "trait_type": "Rarity",
+      "value": "Epic"
+    }
+  ]
+}

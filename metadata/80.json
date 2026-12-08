@@ -1,0 +1,19 @@
+{
+  "name": "Eyescappy #80 — Steampunk",
+  "description": "One hypnotic spiral eye marks this Mutant Eyescappy capybara — Steampunk, an original from the 3,333 collection.",
+  "image": "mutant-80-steampunk.webp",
+  "attributes": [
+    {
+      "trait_type": "Type",
+      "value": "Mutant"
+    },
+    {
+      "trait_type": "Edition",
+      "value": "Original"
+    },
+    {
+      "trait_type": "Rarity",
+      "value": "Epic"
+    }
+  ]
+}

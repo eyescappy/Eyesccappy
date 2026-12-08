@@ -1,0 +1,19 @@
+{
+  "name": "Eyescappy #389 — Umibozu",
+  "description": "One hypnotic spiral eye marks this Mutant Eyescappy capybara — Umibozu, an original from the 3,333 collection.",
+  "image": "mutant-389-umibozu.webp",
+  "attributes": [
+    {
+      "trait_type": "Type",
+      "value": "Mutant"
+    },
+    {
+      "trait_type": "Edition",
+      "value": "Original"
+    },
+    {
+      "trait_type": "Rarity",
+      "value": "Uncommon"
+    }
+  ]
+}

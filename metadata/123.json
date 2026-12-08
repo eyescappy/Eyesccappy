@@ -1,0 +1,19 @@
+{
+  "name": "Eyescappy #123 — Comet",
+  "description": "One hypnotic spiral eye marks this Mutant Eyescappy capybara — Comet, an original from the 3,333 collection.",
+  "image": "mutant-123-comet.webp",
+  "attributes": [
+    {
+      "trait_type": "Type",
+      "value": "Mutant"
+    },
+    {
+      "trait_type": "Edition",
+      "value": "Original"
+    },
+    {
+      "trait_type": "Rarity",
+      "value": "Epic"
+    }
+  ]
+}
