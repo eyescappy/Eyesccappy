@@ -59,6 +59,13 @@
   }
   input[type=text]:focus,select:focus{outline:2px solid var(--cyan);outline-offset:1px;border-color:transparent}
   .hint{font-size:13px;color:var(--ink-faint);margin-top:6px}
+  .stepbtn{
+    display:inline-flex;align-items:center;padding:10px 16px;border-radius:999px;
+    border:1px solid var(--cyan);color:var(--cyan);text-decoration:none;
+    font-family:var(--chunk);font-size:12.5px;letter-spacing:.05em;text-transform:uppercase;
+    transition:background .2s ease,color .2s ease;
+  }
+  .stepbtn:hover{background:var(--cyan);color:#171021}
   .consent{display:flex;gap:10px;align-items:flex-start;margin-top:22px;font-size:14.5px;color:var(--ink-dim);text-transform:none;letter-spacing:0;font-family:var(--body)}
   .consent input{width:20px;height:20px;margin-top:2px;accent-color:var(--lime);flex:none}
   button{
@@ -88,6 +95,15 @@
     <p class="meta">816 GTD spots · Robinhood Chain · Mint opens Fri, Dec 11, 2026 · 21:30 UTC</p>
 
     <form class="card" id="gtdForm" novalidate>
+      <label style="margin-top:0">Complete these steps first</label>
+      <div style="display:flex;flex-wrap:wrap;gap:10px;margin-bottom:6px">
+        <a class="stepbtn" href="https://x.com/intent/follow?screen_name=EyesCappy" target="_blank" rel="noopener">Follow @EyesCappy</a>
+        <a class="stepbtn" href="https://x.com/intent/like?tweet_id=2130574279528083536" target="_blank" rel="noopener">❤ Like the post</a>
+        <a class="stepbtn" href="https://x.com/intent/retweet?tweet_id=2130574279528083536" target="_blank" rel="noopener">🔁 Repost</a>
+        <a class="stepbtn" href="https://x.com/intent/tweet?url=https%3A%2F%2Fx.com%2FEyesCappy%2Fstatus%2F2130574279528083536" target="_blank" rel="noopener">💬 Quote post</a>
+      </div>
+      <div class="hint">Each button opens X with the action ready — just confirm it there, then come back and register.</div>
+
       <label for="xuser">X Username</label>
       <input type="text" id="xuser" name="X Username" placeholder="@yourhandle" autocomplete="off" required>
       <div class="err-text" id="errX">Please enter your X username.</div>
@@ -104,6 +120,12 @@
         <option value="Partner NFT holder">Holder of a partner NFT</option>
         <option value="Other">Other</option>
       </select>
+
+      <label class="consent">
+        <input type="checkbox" id="tasks" required>
+        <span>I have followed @EyesCappy and liked, reposted &amp; quoted the post.</span>
+      </label>
+      <div class="err-text" id="errT">Please complete the steps above and tick this box.</div>
 
       <label class="consent">
         <input type="checkbox" id="agree" required>
@@ -137,6 +159,8 @@
     showErr('errX', !xOk); ok = ok && xOk;
     var wOk = /^0x[a-fA-F0-9]{40}$/.test(w);
     showErr('errW', !wOk); ok = ok && wOk;
+    var tOk = document.getElementById('tasks').checked;
+    showErr('errT', !tOk); ok = ok && tOk;
     var aOk = document.getElementById('agree').checked;
     showErr('errA', !aOk); ok = ok && aOk;
     if(!ok) return;
@@ -151,6 +175,7 @@
         'X Username': x,
         'Wallet': w,
         'Source': document.getElementById('source').value,
+        'Tasks done (follow/like/repost/quote)': 'Yes',
         '_subject': 'GTD Registration — EyescCappy',
         '_template': 'table',
         '_captcha': 'false',
