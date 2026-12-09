@@ -1,11 +1,23 @@
 {
-  "name": "Eyescappy Mutant #1627 (Echo of #179)",
+  "name": "EyescCappy Mutant #1627 (Echo of #179)",
   "description": "Echo edition of Mutant #179. Same hypnotic spiral, its own identity.",
   "image": "mutant-1627-dup-179.webp",
   "attributes": [
-    {"trait_type": "Type", "value": "Mutant"},
-    {"trait_type": "Edition", "value": "Echo"},
-    {"trait_type": "Origin", "value": "Mutant #179"},
-    {"trait_type": "Rarity", "value": "Common"}
+    {
+      "trait_type": "Type",
+      "value": "Mutant"
+    },
+    {
+      "trait_type": "Edition",
+      "value": "Echo"
+    },
+    {
+      "trait_type": "Origin",
+      "value": "Mutant #179"
+    },
+    {
+      "trait_type": "Rarity",
+      "value": "Common"
+    }
   ]
 }
