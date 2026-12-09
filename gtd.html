@@ -113,6 +113,11 @@
       <div class="hint">Your EVM wallet address on Robinhood Chain (starts with 0x, 42 characters).</div>
       <div class="err-text" id="errW">That wallet address doesn't look right — it must start with 0x and be 42 characters.</div>
 
+      <label for="quotelink">Your Quote Post Link</label>
+      <input type="text" id="quotelink" name="Quote Post Link" placeholder="https://x.com/you/status/…" autocomplete="off" spellcheck="false" required>
+      <div class="hint">After quoting the post, tap Share → Copy link on your quote post and paste it here. No quote link = no GTD.</div>
+      <div class="err-text" id="errQ">Please paste the link to your quote post (an x.com status link).</div>
+
       <label for="source">Where did you find us?</label>
       <select id="source" name="Source">
         <option value="X Registry">X Registry post</option>
@@ -159,6 +164,9 @@
     showErr('errX', !xOk); ok = ok && xOk;
     var wOk = /^0x[a-fA-F0-9]{40}$/.test(w);
     showErr('errW', !wOk); ok = ok && wOk;
+    var q = document.getElementById('quotelink').value.trim();
+    var qOk = /^https:\/\/(x\.com|twitter\.com)\/[^\/\s]+\/status\/\d+/.test(q);
+    showErr('errQ', !qOk); ok = ok && qOk;
     var tOk = document.getElementById('tasks').checked;
     showErr('errT', !tOk); ok = ok && tOk;
     var aOk = document.getElementById('agree').checked;
@@ -174,6 +182,7 @@
       body: JSON.stringify({
         'X Username': x,
         'Wallet': w,
+        'Quote Post Link': q,
         'Source': document.getElementById('source').value,
         'Tasks done (follow/like/repost/quote)': 'Yes',
         '_subject': 'GTD Registration — EyescCappy',
