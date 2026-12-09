@@ -1,1 +1,18 @@
-{"background_color":"#120b1c","description":"3,333 calm capybaras. Every one with one spiral eye. Mint on Robinhood Chain.","display":"standalone","icons":[{"purpose":"any","sizes":"1600x1600","src":"assets/logo.webp","type":"image/webp"}],"name":"EyescCappy — The Quiet Guests","scope":".","short_name":"EyescCappy","start_url":".","theme_color":"#120b1c"}
+{
+ "background_color": "#120b1c",
+ "description": "3,333 calm capybaras. Every one with one spiral eye. Mint on Robinhood Chain.",
+ "display": "standalone",
+ "icons": [
+  {
+   "src": "assets/app-icon.png",
+   "sizes": "512x512",
+   "type": "image/png",
+   "purpose": "any"
+  }
+ ],
+ "name": "EyescCappy \u2014 The Quiet Guests",
+ "scope": ".",
+ "short_name": "EyescCappy",
+ "start_url": ".",
+ "theme_color": "#120b1c"
+}
