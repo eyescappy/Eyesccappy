@@ -3,8 +3,8 @@
 <head>
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
-<title>GTD Registration — EyescCappy</title>
-<meta name="description" content="Register your Robinhood Chain wallet for a Guaranteed (GTD) mint spot — EyescCappy, 3,333 mutant capybaras on Robinhood Chain.">
+<title>GTD Registration Closed — EyescCappy</title>
+<meta name="description" content="GTD registration for EyescCappy is closed. The official GTD list is final — mint opens Fri, Dec 11, 2026 · 14:30 UTC on Robinhood Chain.">
 <link rel="icon" type="image/png" href="assets/app-icon.png">
 <link rel="apple-touch-icon" href="assets/app-icon.png">
 <link rel="preconnect" href="https://fonts.googleapis.com">
@@ -44,41 +44,25 @@
     color:var(--yellow);-webkit-text-stroke:2px #23235f;paint-order:stroke fill;
     text-shadow:.05em .05em 0 var(--hot);
   }
-  .sub{text-align:center;color:var(--ink-dim);margin:0 auto 8px;max-width:46ch}
+  .sub{text-align:center;color:var(--ink-dim);margin:0 auto 8px;max-width:52ch}
   .meta{text-align:center;font-family:var(--chunk);font-size:12.5px;letter-spacing:.06em;text-transform:uppercase;color:var(--cyan);margin-bottom:28px}
   .card{
     background:var(--panel);border:1px solid var(--line);border-radius:14px;
     padding:clamp(22px,4vw,36px);backdrop-filter:blur(6px);
-    box-shadow:0 24px 60px rgba(0,0,0,.45);
+    box-shadow:0 24px 60px rgba(0,0,0,.45);text-align:center;
   }
-  label{display:block;font-family:var(--chunk);font-size:12.5px;letter-spacing:.06em;text-transform:uppercase;margin:20px 0 8px;color:var(--lime-soft)}
-  label:first-child{margin-top:0}
-  input[type=text],select{
-    width:100%;padding:13px 14px;border-radius:10px;border:1px solid var(--line);
-    background:rgba(23,16,33,.85);color:var(--ink);font-family:var(--body);font-size:16px;
-  }
-  input[type=text]:focus,select:focus{outline:2px solid var(--cyan);outline-offset:1px;border-color:transparent}
-  .hint{font-size:13px;color:var(--ink-faint);margin-top:6px}
+  .card p{margin:0 0 14px;color:var(--ink-dim)}
+  .card p strong{color:var(--ink)}
+  .actions{display:flex;flex-wrap:wrap;gap:10px;justify-content:center;margin-top:22px}
   .stepbtn{
-    display:inline-flex;align-items:center;padding:10px 16px;border-radius:999px;
+    display:inline-flex;align-items:center;padding:12px 20px;border-radius:999px;
     border:1px solid var(--cyan);color:var(--cyan);text-decoration:none;
     font-family:var(--chunk);font-size:12.5px;letter-spacing:.05em;text-transform:uppercase;
     transition:background .2s ease,color .2s ease;
   }
   .stepbtn:hover{background:var(--cyan);color:#171021}
-  .consent{display:flex;gap:10px;align-items:flex-start;margin-top:22px;font-size:14.5px;color:var(--ink-dim);text-transform:none;letter-spacing:0;font-family:var(--body)}
-  .consent input{width:20px;height:20px;margin-top:2px;accent-color:var(--lime);flex:none}
-  button{
-    width:100%;margin-top:26px;padding:15px;border:none;border-radius:999px;cursor:pointer;
-    font-family:var(--chunk);font-size:16px;letter-spacing:.05em;text-transform:uppercase;
-    background:var(--lime);color:#171021;transition:transform .15s ease,background .2s ease;
-  }
-  button:hover{background:var(--lime-soft);transform:translateY(-1px)}
-  button:disabled{opacity:.55;cursor:wait;transform:none}
-  .msg{display:none;margin-top:20px;padding:14px 16px;border-radius:10px;font-size:15px}
-  .msg.ok{display:block;background:rgba(77,232,224,.12);border:1px solid var(--cyan);color:var(--ink)}
-  .msg.err{display:block;background:rgba(255,46,126,.12);border:1px solid var(--hot);color:var(--ink)}
-  .err-text{display:none;color:#ff8fb8;font-size:13px;margin-top:6px}
+  .stepbtn.solid{background:var(--lime);border-color:var(--lime);color:#171021}
+  .stepbtn.solid:hover{background:var(--lime-soft)}
   footer{text-align:center;padding:22px 16px 30px;color:var(--ink-faint);font-size:13.5px}
   footer a{color:var(--cyan);text-decoration:none}
 </style>
@@ -90,116 +74,22 @@
   </div>
 
   <main class="wrap">
-    <h1>GTD Registration</h1>
-    <p class="sub">Register your wallet for a <strong>Guaranteed (GTD)</strong> mint spot — free mint, you only pay gas.</p>
-    <p class="meta">816 GTD spots · Robinhood Chain · Mint opens Fri, Dec 11, 2026 · 14:30 UTC</p>
+    <h1>GTD Registration Closed</h1>
+    <p class="sub">GTD registration is now <strong>closed</strong> — thank you to everyone who registered.</p>
+    <p class="meta">Mint opens Fri, Dec 11, 2026 · 14:30 UTC · Robinhood Chain</p>
 
-    <form class="card" id="gtdForm" novalidate>
-      <label style="margin-top:0">Complete these steps first</label>
-      <div style="display:flex;flex-wrap:wrap;gap:10px;margin-bottom:6px">
-        <a class="stepbtn" href="https://x.com/intent/follow?screen_name=EyesCappy" target="_blank" rel="noopener">Follow @EyesCappy</a>
-        <a class="stepbtn" href="https://x.com/intent/like?tweet_id=2130574279528083536" target="_blank" rel="noopener">❤ Like the post</a>
-        <a class="stepbtn" href="https://x.com/intent/retweet?tweet_id=2130574279528083536" target="_blank" rel="noopener">🔁 Repost</a>
-        <a class="stepbtn" href="https://x.com/intent/tweet?url=https%3A%2F%2Fx.com%2FEyesCappy%2Fstatus%2F2130574279528083536" target="_blank" rel="noopener">💬 Quote post</a>
+    <div class="card">
+      <p>The official GTD list is <strong>final</strong>. If your wallet is on the list, your free GTD mint is guaranteed during the GTD window: <strong>Friday, December 11, 14:45–15:30 UTC</strong> — you only pay gas.</p>
+      <p>Not on the list? You can still mint in the <strong>FCFS</strong> and <strong>Public</strong> phases on OpenSea. Follow <strong>@EyesCappy</strong> on X for the official announcements.</p>
+      <div class="actions">
+        <a class="stepbtn solid" href="https://opensea.io/collection/eyesccappy" target="_blank" rel="noopener">Mint on OpenSea</a>
+        <a class="stepbtn" href="index.html">Back to the site</a>
       </div>
-      <div class="hint">Each button opens X with the action ready — just confirm it there, then come back and register.</div>
-
-      <label for="xuser">X Username</label>
-      <input type="text" id="xuser" name="X Username" placeholder="@yourhandle" autocomplete="off" required>
-      <div class="err-text" id="errX">Please enter your X username.</div>
-
-      <label for="wallet">Robinhood Chain Wallet</label>
-      <input type="text" id="wallet" name="Wallet" placeholder="0x…" autocomplete="off" spellcheck="false" required>
-      <div class="hint">Your EVM wallet address on Robinhood Chain (starts with 0x, 42 characters).</div>
-      <div class="err-text" id="errW">That wallet address doesn't look right — it must start with 0x and be 42 characters.</div>
-
-      <label for="quotelink">Your Quote Post Link</label>
-      <input type="text" id="quotelink" name="Quote Post Link" placeholder="https://x.com/you/status/…" autocomplete="off" spellcheck="false" required>
-      <div class="hint">After quoting the post, tap Share → Copy link on your quote post and paste it here. No quote link = no GTD.</div>
-      <div class="err-text" id="errQ">Please paste the link to your quote post (an x.com status link).</div>
-
-      <label for="source">Where did you find us?</label>
-      <select id="source" name="Source">
-        <option value="X Registry">X Registry post</option>
-        <option value="Partner community">Partner community</option>
-        <option value="Partner NFT holder">Holder of a partner NFT</option>
-        <option value="Other">Other</option>
-      </select>
-
-      <label class="consent">
-        <input type="checkbox" id="tasks" required>
-        <span>I have followed @EyesCappy and liked, reposted &amp; quoted the post.</span>
-      </label>
-      <div class="err-text" id="errT">Please complete the steps above and tick this box.</div>
-
-      <label class="consent">
-        <input type="checkbox" id="agree" required>
-        <span>I understand: one wallet per person, and a GTD spot is only final once the official list is announced by @EyesCappy.</span>
-      </label>
-      <div class="err-text" id="errA">Please tick the box to continue.</div>
-
-      <button type="submit" id="submitBtn">Register for GTD</button>
-      <div class="msg" id="formMsg"></div>
-    </form>
+    </div>
   </main>
 
   <footer>
     EyescCappy — The Quiet Guests · <a href="index.html">eyesccappy.xyz</a> · Mint on <a href="https://opensea.io/collection/eyesccappy" target="_blank" rel="noopener">OpenSea</a>
   </footer>
-
-<script>
-  var ENDPOINT = "https://formsubmit.co/ajax/b3cbdf278763a76eb8297be12d885eb1";
-  var form = document.getElementById('gtdForm');
-  var msg = document.getElementById('formMsg');
-  var btn = document.getElementById('submitBtn');
-
-  function showErr(id, on){ document.getElementById(id).style.display = on ? 'block' : 'none'; }
-
-  form.addEventListener('submit', function(e){
-    e.preventDefault();
-    var x = document.getElementById('xuser').value.trim();
-    var w = document.getElementById('wallet').value.trim();
-    var ok = true;
-    var xOk = x.length >= 2;
-    showErr('errX', !xOk); ok = ok && xOk;
-    var wOk = /^0x[a-fA-F0-9]{40}$/.test(w);
-    showErr('errW', !wOk); ok = ok && wOk;
-    var q = document.getElementById('quotelink').value.trim();
-    var qOk = /^https:\/\/(x\.com|twitter\.com)\/[^\/\s]+\/status\/\d+/.test(q);
-    showErr('errQ', !qOk); ok = ok && qOk;
-    var tOk = document.getElementById('tasks').checked;
-    showErr('errT', !tOk); ok = ok && tOk;
-    var aOk = document.getElementById('agree').checked;
-    showErr('errA', !aOk); ok = ok && aOk;
-    if(!ok) return;
-
-    btn.disabled = true; btn.textContent = 'Sending…';
-    msg.className = 'msg'; msg.textContent = '';
-
-    fetch(ENDPOINT, {
-      method: 'POST',
-      headers: {'Content-Type': 'application/json', 'Accept': 'application/json'},
-      body: JSON.stringify({
-        'X Username': x,
-        'Wallet': w,
-        'Quote Post Link': q,
-        'Source': document.getElementById('source').value,
-        'Tasks done (follow/like/repost/quote)': 'Yes',
-        '_subject': 'GTD Registration — EyescCappy',
-        '_template': 'table',
-        '_captcha': 'false',
-        '_honey': ''
-      })
-    }).then(function(r){ return r.json(); }).then(function(){
-      msg.className = 'msg ok';
-      msg.innerHTML = '✅ <strong>Registered!</strong> Your wallet is on the GTD candidate list. Watch <strong>@EyesCappy</strong> on X for the official announcement.';
-      form.reset(); btn.disabled = false; btn.textContent = 'Register for GTD';
-    }).catch(function(){
-      msg.className = 'msg err';
-      msg.textContent = 'Something went wrong while sending. Please try again in a moment.';
-      btn.disabled = false; btn.textContent = 'Register for GTD';
-    });
-  });
-</script>
 </body>
 </html>
