@@ -1,3 +1,4 @@
 exclude:
   - b64
   - metadata
+  - "nft/mutant-*-dup-*.webp"
