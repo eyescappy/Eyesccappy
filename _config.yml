@@ -1,0 +1,3 @@
+exclude:
+  - b64
+  - metadata
